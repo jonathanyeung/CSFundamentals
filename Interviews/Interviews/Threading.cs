@@ -20,12 +20,11 @@ namespace Interviews
         {
             _bankTotal = 0;
             //  Notes: The argument to the thread constructor must be a delegate that takes an argument of type object.
-            //  You cannot get type safety through this technique.            
+            //  You cannot get type safety through this technique.
 
             for (int i = 0; i < 10; i++)
             {
                 var newThread = new Thread(Threading.UpdateBankAccount);
-
                 newThread.Start(10);
             }
         }
@@ -44,7 +43,7 @@ namespace Interviews
 
         #region Return Values
         /// <summary>
-        /// Demonstration on how to get return values from a thread. Wrap the 
+        /// Demonstration on how to get return values from a thread. Wrap the
         /// target method in a class that contains fields that can be set.
         /// https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/threading/parameters-and-return-values-for-multithreaded-procedures
         /// </summary>
